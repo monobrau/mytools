@@ -1,0 +1,7 @@
+title = "mytools"
+
+[allowlist]
+description = "Huntress tenant account key used in the public installer download URL"
+regexes = [
+  '''REDACTED_HUNTRESS_KEY''',
+]
